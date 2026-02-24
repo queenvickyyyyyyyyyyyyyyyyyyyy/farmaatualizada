@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Point3D?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Tab?>
+<?import javafx.scene.control.TabPane?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.shape.Polygon?>
+<?import javafx.scene.text.Font?>
+
+<TabPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="600.0" prefWidth="850.0" style="-fx-background-color: #808080;" tabClosingPolicy="UNAVAILABLE" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.lojinha.HelloController">
+    <tabs>
+        <Tab>
+            <content>
+                <AnchorPane minHeight="0.0" minWidth="0.0" prefHeight="371.0" prefWidth="683.0" style="-fx-background-color: #e6e6e6;">
+                    <children>
+                        <Label layoutX="236.0" layoutY="-11.0" prefHeight="40.0" prefWidth="336.0" text="CADASTRO DE PRODUTOS" textAlignment="CENTER">
+                            <font>
+                                <Font name="Javanese Text" size="25.0" />
+                            </font>
+                        </Label>
+                        <TextField fx:id="campoId" layoutX="58.0" layoutY="59.0" onAction="#botaoRemover" />
+                        <TextField fx:id="campoNome" layoutX="329.0" layoutY="59.0" />
+                        <TextField fx:id="campoQuantidade" layoutX="616.0" layoutY="59.0" />
+                        <TextField fx:id="campoCategoria" layoutX="329.0" layoutY="112.0" />
+                        <TextField fx:id="campoPreco" layoutX="57.0" layoutY="119.0" />
+                        <TextField fx:id="campoDescricao" layoutX="616.0" layoutY="112.0" />
+                        <Label layoutX="37.0" layoutY="59.0" text="ID" textAlignment="CENTER">
+                            <font>
+                                <Font size="16.0" />
+                            </font>
+                        </Label>
+                        <Label layoutX="276.0" layoutY="59.0" text="Nome" textAlignment="CENTER">
+                            <font>
+                                <Font size="16.0" />
+                            </font>
+                        </Label>
+                        <Label layoutX="524.0" layoutY="59.0" text="Quantidade" textAlignment="CENTER">
+                            <font>
+                                <Font size="16.0" />
+                            </font>
+                        </Label>
+                        <Label layoutX="17.0" layoutY="119.0" text="Preço" textAlignment="CENTER">
+                            <font>
+                                <Font size="16.0" />
+                            </font>
+                        </Label>
+                        <Label layoutX="251.0" layoutY="112.0" text="Categoria" textAlignment="CENTER">
+                            <font>
+                                <Font size="16.0" />
+                            </font>
+                        </Label>
+                        <Label layoutX="531.0" layoutY="112.0" text="Descrição" textAlignment="CENTER">
+                            <font>
+                                <Font size="16.0" />
+                            </font>
+                        </Label>
+                  <Button fx:id="botaoDeAdicionarClicado1" layoutX="241.0" layoutY="182.0" mnemonicParsing="false" onAction="#botaoAdicionar" prefHeight="31.0" prefWidth="88.0" style="-fx-background-color: #808080;" text="Adicionar">
+                     <font>
+                        <Font size="15.0" />
+                     </font>
+                  </Button>
+                  <Button fx:id="botaoDeAdicionarClicado2" layoutX="480.0" layoutY="182.0" mnemonicParsing="false" onAction="#botaoRemover" prefHeight="31.0" prefWidth="88.0" style="-fx-background-color: #808080;" text="Remover">
+                     <font>
+                        <Font size="15.0" />
+                     </font>
+                  </Button>
+                  <TableView fx:id="tabelaProdutos" layoutX="1.0" layoutY="255.0" prefHeight="251.0" prefWidth="850.0" style="-fx-background-color: #e6e6e6;">
+                    <columns>
+                      <TableColumn fx:id="colId" prefWidth="120.0" style="-fx-background-color: #808080;" text=" ID" />
+                      <TableColumn fx:id="colNome" prefWidth="128.00006103515625" style="-fx-background-color: #808080;" text="NOME" />
+                        <TableColumn fx:id="colQuantidade" prefWidth="144.800048828125" style="-fx-background-color: #808080;" text="QUANTIDADE" />
+                        <TableColumn fx:id="colPreco" prefWidth="154.39996337890625" style="-fx-background-color: #808080;" text="PREÇO" />
+                        <TableColumn fx:id="colCategoria" prefWidth="155.199951171875" style="-fx-background-color: #808080;" text="CATEGORIA" />
+                        <TableColumn fx:id="colDescricao" prefWidth="156.0001220703125" style="-fx-background-color: #808080;" text="DESCRIÇÃO" />
+                    </columns>
+                  </TableView>
+                  <Label layoutX="143.0" layoutY="508.0" prefHeight="36.0" prefWidth="140.0" text="Quantidade total:" textAlignment="CENTER">
+                     <font>
+                        <Font size="18.0" />
+                     </font>
+                  </Label>
+                  <Label layoutX="438.0" layoutY="507.0" prefHeight="36.0" prefWidth="90.0" text="Preço total:" textAlignment="CENTER">
+                     <font>
+                        <Font size="18.0" />
+                     </font>
+                  </Label>
+                  <TextField fx:id="txtQtd" editable="false" layoutX="298.0" layoutY="514.0" onAction="#txtQtd" prefHeight="25.0" prefWidth="122.0" />
+                  <TextField fx:id="txtPreco" editable="false" layoutX="539.0" layoutY="514.0" onAction="#txtPreco" prefHeight="25.0" prefWidth="122.0" />
+                  <Polygon fill="#85a0ab" layoutX="210.0" layoutY="58.0" points="-26.75, -31.25, -3.5, -9.5, -3.5, -55.0" stroke="BLACK" strokeLineCap="ROUND" strokeLineJoin="ROUND" strokeWidth="0.0" AnchorPane.leftAnchor="182.75" AnchorPane.rightAnchor="643.0">
+                     <rotationAxis>
+                        <Point3D x="23.0" z="1.0" />
+                     </rotationAxis>
+                  </Polygon>
+                  <Polygon fill="#d9d9d9" layoutX="218.0" layoutY="58.0" points="-26.75, -31.25, -3.5, -9.5, -3.5, -55.0" stroke="BLACK" strokeLineCap="ROUND" strokeLineJoin="ROUND" strokeWidth="0.0" />
+                  <Polygon fill="#85a0ab" layoutX="226.0" layoutY="58.0" points="-26.75, -31.25, -3.5, -9.5, -3.5, -55.0" stroke="BLACK" strokeLineCap="ROUND" strokeLineJoin="ROUND" strokeWidth="0.0" />
+
+                    </children></AnchorPane>
+            </content>
+        </Tab>
+
+    </tabs>
+
+
+</TabPane>
